@@ -1,0 +1,18 @@
+.about {
+  padding: 100px 8%;
+  max-width: 900px;
+  margin: auto;
+}
+
+.about-text {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--text-color);
+  margin-bottom: 18px;
+}
+
+.about-highlight {
+  margin-top: 20px;
+  font-weight: 500;
+  color: var(--primary-color);
+}
