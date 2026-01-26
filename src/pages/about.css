@@ -1,5 +1,5 @@
 .about {
-  padding: 100px 8%;
+  padding: 100px 5%;
   max-width: 900px;
   margin: auto;
 }
@@ -7,12 +7,16 @@
 .about-text {
   font-size: 1rem;
   line-height: 1.8;
-  color: var(--text-color);
+  color: var(--muted);
   margin-bottom: 18px;
+  animation: fade-up 420ms ease both;
 }
 
 .about-highlight {
   margin-top: 20px;
-  font-weight: 500;
-  color: var(--primary-color);
+  font-weight: 600;
+  color: var(--accent);
+  animation: fade-up 500ms ease both;
 }
+
+.section-title { text-align: left; margin-bottom: 14px; }

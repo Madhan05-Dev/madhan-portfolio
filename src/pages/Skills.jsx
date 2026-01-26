@@ -21,12 +21,12 @@ export default function Skills() {
         </div>
 
         <div className="skill-card">
-          <h3>Backend</h3>
+          <h3>Backend & APIs</h3>
           <ul>
             <li>Python</li>
             <li>Django</li>
             <li>Django REST Framework</li>
-            <li>REST API Development</li>
+            <li>REST APIs</li>
           </ul>
         </div>
 
@@ -34,15 +34,18 @@ export default function Skills() {
           <h3>Database</h3>
           <ul>
             <li>MySQL</li>
-            <li>MongoDB <span>(Basic)</span></li>
+            <li>MongoDB</li>
           </ul>
         </div>
 
         <div className="skill-card">
-          <h3>Learning</h3>
+          <h3>Tools</h3>
           <ul>
-            <li>Node.js</li>
-            <li>Express.js</li>
+            <li>Git</li>
+            <li>Github</li>
+            <li>VS Code</li>
+            <li>Netlify</li>
+            <li>Postman</li>
           </ul>
         </div>
       </div>

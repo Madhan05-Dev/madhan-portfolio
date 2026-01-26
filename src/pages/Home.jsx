@@ -1,8 +1,12 @@
+import React, { useState } from "react";
 import { Typewriter } from "react-simple-typewriter";
 import "./home.css";
 import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
+import ResumeModal from "../components/ResumeModal";
 
 export default function Home() {
+  const [showResumeModal, setShowResumeModal] = useState(false);
+
   return (
     <section id="home" className="hero-rich">
       <div className="hero-left">
@@ -37,9 +41,9 @@ export default function Home() {
           <a href="#about" className="btn-primary">
             About Me
           </a>
-          <a href="/resume.pdf" className="btn-outline">
+          <button className="btn-outline" onClick={() => setShowResumeModal(true)}>
             Download Resume
-          </a>
+          </button>
         </div>
       </div>
       <div className="social-icons">
@@ -74,6 +78,8 @@ export default function Home() {
       <div className="hero-right">
         <img src="/avatar.png" alt="Developer Avatar" />
       </div>
+
+      <ResumeModal isOpen={showResumeModal} onClose={() => setShowResumeModal(false)} />
     </section>
   );
 }

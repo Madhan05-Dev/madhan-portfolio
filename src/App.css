@@ -1,4 +1,5 @@
-#root {
+/* Root container for app layout */
+#root, .container {
   max-width: 1280px;
   margin: 0 auto;
   padding: 2rem;
@@ -7,36 +8,19 @@
 
 .logo {
   height: 6em;
-  padding: 1.5em;
+  padding: 1.25em;
   will-change: filter;
-  transition: filter 300ms;
+  transition: filter 300ms, transform 220ms;
 }
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
-}
+.logo:hover { filter: drop-shadow(0 0 1.8em rgba(100,108,255,0.45)); transform: translateY(-4px); }
+.logo.react:hover { filter: drop-shadow(0 0 1.8em rgba(97,218,255,0.45)); }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+@keyframes logo-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
 
 @media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+  a:nth-of-type(2) .logo { animation: logo-spin infinite 20s linear; }
 }
 
-.card {
-  padding: 2em;
-}
+.card { padding: 1.5rem; border-radius: 12px; }
 
-.read-the-docs {
-  color: #888;
-}
+.read-the-docs { color: var(--muted); }
